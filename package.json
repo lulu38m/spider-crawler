@@ -52,9 +52,9 @@
     "prepublishOnly": "npm test && npm run build"
   },
   "devDependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.0",
-    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
-    "@fontsource-variable/literata": "^5.3.0",
+    "@fontsource-variable/atkinson-hyperlegible-mono": "^6.0.0",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource-variable/literata": "^6.0.2",
     "@mozilla/readability": "^0.6.0",
     "@tesseract.js-data/eng": "^1.0.0",
     "@tesseract.js-data/fra": "^1.0.0",
